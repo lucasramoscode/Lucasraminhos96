@@ -3,7 +3,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=carlosvinicius-ai&color=blueviolet" alt="Profile views" /> </p>
 
 - 🎓 Formado em Analise Desenvolvimento de Sistemas
-- :tada: Tenho 28 anos
+- :tada: Tenho 30 anos
  - ✉️ meu e-mail: lucas.ramos.oliveira2608@gmail.com
 
   [![card](https://github-readme-stats.vercel.app/api?username=lucasramoscode&theme=tokyonight&show_icons=true)](https://github.com/lucasramoscode/)
